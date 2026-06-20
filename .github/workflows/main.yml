@@ -1,0 +1,12 @@
+name: Run My Student Assignment Action
+
+# This tells the robot to trigger whenever a change is pushed to the main branch
+on: [push]
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      # This is the specific step required by your assignment
+      - name: 23f2000028@ds.study.iitm.ac.in
+        run: echo "Hello, world! Assignment step verification."
